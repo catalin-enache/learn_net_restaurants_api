@@ -79,3 +79,4 @@ fabric.properties
 
 /Restaurants.API/obj/
 /Restaurants.API/bin/
+.DS_Store
