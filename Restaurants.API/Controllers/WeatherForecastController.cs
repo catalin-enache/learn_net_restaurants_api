@@ -7,11 +7,11 @@ namespace Restaurants.API.Controllers;
 public class WeatherForecastController : ControllerBase
 {
     private readonly ILogger<WeatherForecastController> _logger;
-    private readonly WeatherForecastService _weatherForecastService;
+    private readonly IWeatherForecastService _weatherForecastService;
 
     public WeatherForecastController(
         ILogger<WeatherForecastController> logger, 
-        WeatherForecastService weatherForecastService
+        IWeatherForecastService weatherForecastService
     )
     {
         _logger = logger;
@@ -19,9 +19,9 @@ public class WeatherForecastController : ControllerBase
     }
 
     [HttpGet]
-    public IEnumerable<WeatherForecast> Get()
+    public ActionResult<IEnumerable<WeatherForecast>> Get()
     {
         var result = _weatherForecastService.Get();
-        return result;
+        return Ok(result);
     }
 }
