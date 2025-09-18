@@ -13,3 +13,8 @@ Accept: application/json
     "min": -5,
     "max": 5
 }
+
+###
+
+GET {{Restaurants_API_HostAddress}}/api/restaurants
+Accept: application/json
