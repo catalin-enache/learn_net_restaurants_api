@@ -1,0 +1,48 @@
+####################### Start a new Project #################
+# generate project files
+dotnet new webapi -n Restaurants.API --no-openapi --use-controllers
+
+# generate Solution
+dotnet new sln -n Restaurants
+
+# link solution to the project
+dotnet sln add ./Restaurants.API
+
+# add packages to .csproj
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 8.0.20
+
+ 
+# creates a manifest inside solution where we can install .NET CLI tools with specific versions
+dotnet new tool-manifest
+
+dotnet tool install dotnet-ef --version 8.0.20 
+
+dotnet ef --help 
+
+####################### DB #################
+
+# docker container for SQL Server
+
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Passw0rd" \
+  -p 1433:1433 --name mssql-local \
+  --platform linux/amd64 \
+  -d mcr.microsoft.com/mssql/server:2022-latest
+
+# connection string:
+Server=localhost,1433;Database=RestaurantsDb;User Id=sa;Password=Passw0rd;Encrypt=True;TrustServerCertificate=True;MultipleActiveResultSets=True
+ 
+# create a new database
+docker run -it --rm \
+  mcr.microsoft.com/mssql-tools \
+  /opt/mssql-tools/bin/sqlcmd -S host.docker.internal,1433 -U sa -P 'Passw0rd' \
+  -Q "CREATE DATABASE [RestaurantsDb];"
+
+####################### Migrations #################
+
+dotnet ef migrations add Init \
+  --project Restaurants.Infrastructure \
+  --startup-project Restaurants.API                  
+
+dotnet ef database update \
+  --project Restaurants.Infrastructure \
+  --startup-project Restaurants.API
