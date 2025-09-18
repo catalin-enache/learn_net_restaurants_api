@@ -41,11 +41,11 @@ docker run -it --rm \
 
 dotnet ef migrations add Init \
   --project Restaurants.Infrastructure \
-  --startup-project Restaurants.API  
+  --startup-project Restaurants.API
   
 dotnet ef migrations add KiloCaloriesAddedToDish \
   --project Restaurants.Infrastructure \
-  --startup-project Restaurants.API                  
+  --startup-project Restaurants.API
 
 dotnet ef database update \
   --project Restaurants.Infrastructure \
