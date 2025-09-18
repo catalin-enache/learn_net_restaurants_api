@@ -43,7 +43,8 @@ internal class RestaurantSeeder(RestaurantsDbContext dbContext) : IRestaurantSee
                     {
                         Name = "Chicken Nuggets",
                         Description = "Crispy chicken nuggets",
-                        Price = 5.99m
+                        Price = 5.99m,
+                        KiloCalories = 300
                     },
                     new()
                     {
@@ -73,7 +74,8 @@ internal class RestaurantSeeder(RestaurantsDbContext dbContext) : IRestaurantSee
                     {
                         Name = "Big Mac",
                         Description = "Two all-beef patties, special sauce, lettuce, cheese, pickles, onions on a sesame seed bun",
-                        Price = 7.99m
+                        Price = 7.99m,
+                        KiloCalories = 1000
                     },
                     new()
                     {
