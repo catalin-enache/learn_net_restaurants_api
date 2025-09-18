@@ -1,6 +1,5 @@
-using Microsoft.EntityFrameworkCore;
 using Restaurants.API;
-using Restaurants.Infrastructure.Persistence;
+using Restaurants.Infrastructure.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,8 +9,7 @@ builder.Services.AddControllers();
 
 builder.Services.AddScoped<IWeatherForecastService, WeatherForecastService>();
 
-builder.Services.AddDbContext<RestaurantsDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("SqlServer")));
+builder.Services.AddInfrastructure(builder.Configuration);
 
 var app = builder.Build();
 
