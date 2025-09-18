@@ -11,4 +11,9 @@ public class RestaurantsService(IRestaurantsRepository restaurantsRepository, IL
         logger.LogInformation("Getting all restaurants");
         return await restaurantsRepository.GetAllAsync();
     }
+    public async Task<Restaurant?> GetRestaurantById(int id)
+    {
+        logger.LogInformation("Getting restaurant by id: {id}", id);
+        return await restaurantsRepository.GetByIdAsync(id);
+    }
 }

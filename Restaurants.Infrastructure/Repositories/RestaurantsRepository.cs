@@ -13,4 +13,11 @@ internal class RestaurantsRepository(RestaurantsDbContext dbContext) : IRestaura
             .Include(r => r.Dishes)
             .ToListAsync();
     }
+    
+    public async Task<Restaurant?> GetByIdAsync(int id)
+    {
+        return await dbContext.Restaurants
+            .Include(r => r.Dishes)
+            .FirstOrDefaultAsync(r => r.Id == id);
+    }
 }

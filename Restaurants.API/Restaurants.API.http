@@ -18,3 +18,8 @@ Accept: application/json
 
 GET {{Restaurants_API_HostAddress}}/api/restaurants
 Accept: application/json
+
+###
+
+GET {{Restaurants_API_HostAddress}}/api/restaurants/3
+Accept: application/json
