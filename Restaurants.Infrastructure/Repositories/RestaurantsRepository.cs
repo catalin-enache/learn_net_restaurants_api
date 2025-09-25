@@ -20,4 +20,11 @@ internal class RestaurantsRepository(RestaurantsDbContext dbContext) : IRestaura
             .Include(r => r.Dishes)
             .FirstOrDefaultAsync(r => r.Id == id);
     }
+    
+    public async Task<int> Create(Restaurant restaurant)
+    {
+        dbContext.Restaurants.Add(restaurant);
+        await dbContext.SaveChangesAsync();
+        return restaurant.Id; // added by EF after SaveChanges
+    }
 }

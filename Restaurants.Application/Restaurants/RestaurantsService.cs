@@ -28,4 +28,16 @@ public class RestaurantsService(
         var restaurantDto = mapper.Map<RestaurantDto?>(restaurant);
         return restaurantDto;
     }
+    
+    public async Task<int> Create(CreateRestaurantDto dto)
+    {
+        logger.LogInformation("Creating restaurant: {dto}", dto);
+        var restaurant = mapper.Map<Restaurant>(dto);
+        if (restaurant == null)
+        {
+            throw new ArgumentNullException(nameof(restaurant), "Mapped restaurant is null");
+        }
+        int id = await restaurantsRepository.Create(restaurant);
+        return id;
+    }
 }

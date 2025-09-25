@@ -23,3 +23,23 @@ Accept: application/json
 
 GET {{Restaurants_API_HostAddress}}/api/restaurants/1
 Accept: application/json
+
+###
+
+
+POST {{Restaurants_API_HostAddress}}/api/restaurants
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Mine",
+    "description": "My Restaurant",
+    "category": "Fast Food",
+    "hasDelivery": true,
+    "contactEmail": "r@k.c",
+    "contactNumber": "123456789",
+    "city": "New York",
+    "street": "5th Avenue",
+    "postalCode": "10001"
+  
+}
