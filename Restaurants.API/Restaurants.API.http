@@ -32,9 +32,9 @@ Content-Type: application/json
 Accept: application/json
 
 {
-    "name": "Mee",
+    "name": "Mine",
     "description": "My Restaurant",
-    "category": "Fast Food",
+    "category": "Japanese",
     "hasDelivery": true,
     "contactEmail": "r@kc",
     "contactNumber": "123456789",
