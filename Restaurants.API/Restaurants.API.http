@@ -32,14 +32,14 @@ Content-Type: application/json
 Accept: application/json
 
 {
-    "name": "Mine",
+    "name": "Mee",
     "description": "My Restaurant",
     "category": "Fast Food",
     "hasDelivery": true,
-    "contactEmail": "r@k.c",
+    "contactEmail": "r@kc",
     "contactNumber": "123456789",
     "city": "New York",
     "street": "5th Avenue",
-    "postalCode": "10001"
+    "postalCode": "10-001"
   
 }
