@@ -1,6 +1,7 @@
 using Mediator;
 using Microsoft.AspNetCore.Mvc;
 using Restaurants.Application.Commands.CreateRestaurant;
+using Restaurants.Application.Commands.DeleteRestaurant;
 using Restaurants.Application.Queries.GetAllRestaurants;
 using Restaurants.Application.Queries.GetRestaurantById;
 using Restaurants.Application.Restaurants;
@@ -35,5 +36,16 @@ public class RestaurantsController(IMediator mediator): ControllerBase
     {
         int id = await mediator.Send(command);
         return CreatedAtAction(nameof(GetById), new { id }, null);
+    }
+    
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> DeleteRestaurant([FromRoute]int id)
+    {
+        var isDeleted = await mediator.Send(new DeleteRestaurantCommand(id));
+        if (isDeleted)
+        {
+            return NoContent();
+        }
+        return NotFound();
     }
 }

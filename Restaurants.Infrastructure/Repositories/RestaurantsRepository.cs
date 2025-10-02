@@ -27,4 +27,10 @@ internal class RestaurantsRepository(RestaurantsDbContext dbContext) : IRestaura
         await dbContext.SaveChangesAsync();
         return restaurant.Id; // added by EF after SaveChanges
     }
+    
+    public async Task Delete(Restaurant restaurant)
+    {
+        dbContext.Restaurants.Remove(restaurant);
+        await dbContext.SaveChangesAsync();
+    }
 }

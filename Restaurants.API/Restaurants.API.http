@@ -43,3 +43,7 @@ Accept: application/json
     "postalCode": "10-001"
   
 }
+
+###
+
+DELETE {{Restaurants_API_HostAddress}}/api/restaurants/3003
