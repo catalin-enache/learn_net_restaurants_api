@@ -1,5 +1,6 @@
 using AutoMapper;
 using Restaurants.Application.Commands.CreateRestaurant;
+using Restaurants.Application.Commands.UpdateRestaurant;
 using Restaurants.Domain.Entities;
 
 namespace Restaurants.Application.Restaurants.Dtos;
@@ -8,6 +9,18 @@ public class RestaurantsProfile : Profile
 {
     public RestaurantsProfile()
     {
+
+        CreateMap<UpdateRestaurantCommand, Restaurant>()
+            .ForMember((dest) => dest.Address,
+                (opt) =>
+                    opt.MapFrom((src, r) => new Address
+                    {
+                        City = src.City ?? r.Address?.City,
+                        Street = src.Street ?? r.Address?.Street,
+                        PostalCode = src.PostalCode ?? r.Address?.PostalCode
+                    }))
+            .ForAllMembers(opt => opt.Condition((src, dest, srcMember) => srcMember != null));
+        
         CreateMap<CreateRestaurantCommand, Restaurant>()
             .ForMember((dest) => dest.Address,
                 (opt) =>

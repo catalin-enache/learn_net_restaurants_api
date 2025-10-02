@@ -46,4 +46,17 @@ Accept: application/json
 
 ###
 
+
+PATCH {{Restaurants_API_HostAddress}}/api/restaurants/3006
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Mine Updated",
+  "street": "7th Avenue",
+  "postalCode": "10-002"
+}
+
+###
+
 DELETE {{Restaurants_API_HostAddress}}/api/restaurants/3003

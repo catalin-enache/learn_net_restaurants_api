@@ -24,7 +24,7 @@ public static class ServiceCollectionExtensions
             // in which assembly to look for Profiles
             typeof(ServiceCollectionExtensions)
         );
-        // registering all validators from the assembly containing CreateRestaurantDtoValidator
+        // registering all validators from the assembly containing CreateRestaurantCommandValidator
         // https://docs.fluentvalidation.net/en/latest/di.html
         // https://docs.fluentvalidation.net/en/latest/aspnet.html
         services.AddValidatorsFromAssemblyContaining<CreateRestaurantCommandValidator>();
