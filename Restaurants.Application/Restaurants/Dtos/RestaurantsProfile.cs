@@ -1,6 +1,6 @@
 using AutoMapper;
-using Restaurants.Application.Commands.CreateRestaurant;
-using Restaurants.Application.Commands.UpdateRestaurant;
+using Restaurants.Application.Restaurants.Commands.CreateRestaurant;
+using Restaurants.Application.Restaurants.Commands.UpdateRestaurant;
 using Restaurants.Domain.Entities;
 
 namespace Restaurants.Application.Restaurants.Dtos;

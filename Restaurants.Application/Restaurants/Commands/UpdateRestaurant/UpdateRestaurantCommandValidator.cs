@@ -1,6 +1,6 @@
 using FluentValidation;
 
-namespace Restaurants.Application.Commands.UpdateRestaurant;
+namespace Restaurants.Application.Restaurants.Commands.UpdateRestaurant;
 
 public class UpdateRestaurantCommandValidator : AbstractValidator<UpdateRestaurantCommand>
 {

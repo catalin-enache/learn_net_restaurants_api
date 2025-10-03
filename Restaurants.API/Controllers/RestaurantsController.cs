@@ -1,10 +1,10 @@
 using Mediator;
 using Microsoft.AspNetCore.Mvc;
-using Restaurants.Application.Commands.CreateRestaurant;
-using Restaurants.Application.Commands.DeleteRestaurant;
-using Restaurants.Application.Commands.UpdateRestaurant;
-using Restaurants.Application.Queries.GetAllRestaurants;
-using Restaurants.Application.Queries.GetRestaurantById;
+using Restaurants.Application.Restaurants.Commands.CreateRestaurant;
+using Restaurants.Application.Restaurants.Commands.DeleteRestaurant;
+using Restaurants.Application.Restaurants.Commands.UpdateRestaurant;
+using Restaurants.Application.Restaurants.Queries.GetAllRestaurants;
+using Restaurants.Application.Restaurants.Queries.GetRestaurantById;
 
 namespace Restaurants.API.Controllers;
 

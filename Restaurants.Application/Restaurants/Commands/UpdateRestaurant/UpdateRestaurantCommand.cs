@@ -1,7 +1,7 @@
 using Mediator;
 using Restaurants.Domain.Entities;
 
-namespace Restaurants.Application.Commands.UpdateRestaurant;
+namespace Restaurants.Application.Restaurants.Commands.UpdateRestaurant;
 
 public class UpdateRestaurantCommand : IRequest<Restaurant?>
 {

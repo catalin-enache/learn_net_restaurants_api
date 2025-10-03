@@ -59,4 +59,4 @@ Accept: application/json
 
 ###
 
-DELETE {{Restaurants_API_HostAddress}}/api/restaurants/3003
+DELETE {{Restaurants_API_HostAddress}}/api/restaurants/4002
