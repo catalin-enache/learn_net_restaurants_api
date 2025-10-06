@@ -60,3 +60,17 @@ Accept: application/json
 ###
 
 DELETE {{Restaurants_API_HostAddress}}/api/restaurants/4002
+
+
+###
+
+POST {{Restaurants_API_HostAddress}}/api/restaurants/3006/Dishes
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Sushi",
+    "description": "Delicious sushi",
+    "price": 20.5,
+    "kiloCalories": 300
+}

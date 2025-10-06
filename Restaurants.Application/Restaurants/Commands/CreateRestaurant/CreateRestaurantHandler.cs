@@ -14,7 +14,7 @@ public class CreateRestaurantHandler(
 {
     public async ValueTask<int> Handle(CreateRestaurantCommand request, CancellationToken cancellationToken)
     {
-        logger.LogInformation("Creating restaurant: {request}", request);
+        logger.LogInformation("Creating restaurant: {@request}", request);
         var restaurant = mapper.Map<Restaurant>(request);
         if (restaurant == null)
         {
