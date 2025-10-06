@@ -84,6 +84,7 @@ fabric.properties
 bin/
 obj/
 out/
+Logs/
 
 # Test results & user-specific stuff
 TestResults/
