@@ -1,3 +1,5 @@
+using Restaurants.Domain.Exceptions;
+
 namespace Restaurants.API.Middlewares;
 
 public class ErrorHandlingMiddleware(ILogger<ErrorHandlingMiddleware> logger) : IMiddleware
@@ -8,6 +10,14 @@ public class ErrorHandlingMiddleware(ILogger<ErrorHandlingMiddleware> logger) : 
         try
         {
             await next(context);
+        }
+        catch (NotFoundException ex)
+        {
+            logger.LogWarning(ex, "A not found exception occurred: {Message}", ex.Message);
+
+            context.Response.StatusCode = StatusCodes.Status404NotFound;
+            context.Response.ContentType = "application/json";
+            await context.Response.WriteAsJsonAsync(ex.Message);
         }
         catch (Exception ex)
         {
