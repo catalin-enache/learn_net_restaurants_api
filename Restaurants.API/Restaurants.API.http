@@ -47,7 +47,7 @@ Accept: application/json
 ###
 
 
-PATCH {{Restaurants_API_HostAddress}}/api/restaurants/3005
+PATCH {{Restaurants_API_HostAddress}}/api/restaurants/3006
 Content-Type: application/json
 Accept: application/json
 
@@ -64,7 +64,7 @@ DELETE {{Restaurants_API_HostAddress}}/api/restaurants/4002
 
 ###
 
-POST {{Restaurants_API_HostAddress}}/api/restaurants/3005/Dishes
+POST {{Restaurants_API_HostAddress}}/api/restaurants/3006/Dishes
 Content-Type: application/json
 Accept: application/json
 
@@ -74,3 +74,16 @@ Accept: application/json
     "price": 20.5,
     "kiloCalories": 300
 }
+
+###
+
+GET {{Restaurants_API_HostAddress}}/api/restaurants/3006/dishes
+Content-Type: application/json
+Accept: application/json
+
+###
+
+GET {{Restaurants_API_HostAddress}}/api/restaurants/3006/dishes/3002
+Content-Type: application/json
+Accept: application/json
+
