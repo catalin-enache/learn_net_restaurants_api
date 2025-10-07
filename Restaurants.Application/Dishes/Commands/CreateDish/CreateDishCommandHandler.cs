@@ -12,9 +12,9 @@ public class CreateDishCommandHandler(
     IRestaurantsRepository restaurantRepository,
     IDishesRepository dishesRepository,
     IMapper mapper
-) : IRequestHandler<CreateDishCommand>
+) : IRequestHandler<CreateDishCommand, int>
 {
-    public async ValueTask<Unit> Handle(CreateDishCommand request, CancellationToken cancellationToken)
+    public async ValueTask<int> Handle(CreateDishCommand request, CancellationToken cancellationToken)
     {
         logger.LogInformation("Creating new dish {@DishRequest}", request);
         var restaurant =  await restaurantRepository.GetByIdAsync(request.RestaurantId);
@@ -24,7 +24,6 @@ public class CreateDishCommandHandler(
             throw new NotFoundException(nameof(Restaurant), request.RestaurantId.ToString());
         }
         var dish = mapper.Map<Dish>(request);
-        await dishesRepository.Create(dish);
-        return Unit.Value;
+        return await dishesRepository.Create(dish);
     }
 }

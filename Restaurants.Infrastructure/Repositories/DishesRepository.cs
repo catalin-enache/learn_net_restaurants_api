@@ -12,4 +12,10 @@ internal class DishesRepository(RestaurantsDbContext dbContext) : IDishesReposit
         await dbContext.SaveChangesAsync();
         return dish.Id; // added by EF after SaveChanges
     }
+    
+    public async Task Delete(IEnumerable<Dish> dishes)
+    {
+        dbContext.Dishes.RemoveRange(dishes);
+        await dbContext.SaveChangesAsync();
+    }
 }

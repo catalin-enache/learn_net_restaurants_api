@@ -87,3 +87,10 @@ GET {{Restaurants_API_HostAddress}}/api/restaurants/3006/dishes/3002
 Content-Type: application/json
 Accept: application/json
 
+
+###
+
+DELETE {{Restaurants_API_HostAddress}}/api/restaurants/3006/dishes
+Content-Type: application/json
+Accept: application/json
+
