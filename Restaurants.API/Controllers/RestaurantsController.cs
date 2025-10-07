@@ -18,6 +18,7 @@ public class RestaurantsController(IMediator mediator): ControllerBase
     // [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(IEnumerable<RestaurantDto>))]
     public async Task<ActionResult<IEnumerable<RestaurantDto>>> GetAll()
     {
+        await Task.Delay(2000);
         var restaurants = await mediator.Send(new GetAllRestaurantsQuery());
         return Ok(restaurants);
     }
