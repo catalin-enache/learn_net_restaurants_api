@@ -47,7 +47,7 @@ Accept: application/json
 ###
 
 
-PATCH {{Restaurants_API_HostAddress}}/api/restaurants/3006
+PATCH {{Restaurants_API_HostAddress}}/api/restaurants/3005
 Content-Type: application/json
 Accept: application/json
 
@@ -64,7 +64,7 @@ DELETE {{Restaurants_API_HostAddress}}/api/restaurants/4002
 
 ###
 
-POST {{Restaurants_API_HostAddress}}/api/restaurants/3006/Dishes
+POST {{Restaurants_API_HostAddress}}/api/restaurants/3005/Dishes
 Content-Type: application/json
 Accept: application/json
 
