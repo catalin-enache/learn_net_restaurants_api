@@ -94,3 +94,26 @@ DELETE {{Restaurants_API_HostAddress}}/api/restaurants/3006/dishes
 Content-Type: application/json
 Accept: application/json
 
+
+###
+
+POST {{Restaurants_API_HostAddress}}/register
+Content-Type: application/json
+Accept: application/json
+
+{
+    "email": "testuser@test.com",
+    "password": "Test123$"
+}
+
+
+###
+
+POST {{Restaurants_API_HostAddress}}/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "testuser@test.com",
+  "password": "Test123$"
+}
