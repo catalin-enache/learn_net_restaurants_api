@@ -1,4 +1,5 @@
 @Restaurants_API_HostAddress = https://localhost:7110
+@token = CfDJ8G1S-21JmIpFmXzq71oVbcVKFt3AWfV-aE99yClQsQEja_Pvoj_Iy2R1LUDekF1Ntm2w-tnGQ9VV7zeR3FOIF752r3CkseWwbp2n-DtVao_iSQYBjWWhJ-cLQ62Kyvkc1TBEF5FpFzGVp3gSoaHbR8N-PBh7RRelm3unRaJQfhnWuj2mABYfviv1ODxFPjWzmo2KP_jwGXGsoVmPfat17BySGyD4F_UnZ5IoTs2wc3cexxbaX3FzF5vNV-wcG90Eyvi3RAcucg09JF4I-N2QQYiDYlVa_jP0b3k4jB5gxePY99pr7tNQxBGbcm4aXeMsmvMQe91dhKkE8MjnTJIc7nRKAoqToWp3tGVuqC9UeVB2WItasjBiLvMT3VgYO9Y0QYeEmbmo03AaP8C3gTnbUhxm9CmTZJoWO4QpieXrfLTxdovPzP-yX6pkWgMFoN6jFp-D3erlrz5wqMIJf1DGtHSpBwCHkqARu_euoA8L0kx_JQfJDtxz9N0rfR8sGPkhUdSbGkpSGSvVQKceJ_aXdJBwr1QPJK9RybScdk2k3icJ3uz1a0F1P3dyu7U7ZQnAmPY9Fj9OzRo8EIEazL84nN8LFtaVe7rbJkymkSD_7Q31UDg8OySTaLVKmOLulPxZQ84Uicdps2slTi_VqytkmP3F3jkBxunkl6caM5m30fXyTUT-KA9lTHG2jsUAA6y9gg
 
 GET {{Restaurants_API_HostAddress}}/weatherforecast/
 Accept: application/json
@@ -23,6 +24,7 @@ Accept: application/json
 
 GET {{Restaurants_API_HostAddress}}/api/restaurants/1
 Accept: application/json
+Authorization: Bearer {{token}}
 
 ###
 
@@ -30,6 +32,7 @@ Accept: application/json
 POST {{Restaurants_API_HostAddress}}/api/restaurants
 Content-Type: application/json
 Accept: application/json
+Authorization: Bearer {{token}}
 
 {
     "name": "Mine",
@@ -50,6 +53,7 @@ Accept: application/json
 PATCH {{Restaurants_API_HostAddress}}/api/restaurants/3006
 Content-Type: application/json
 Accept: application/json
+Authorization: Bearer {{token}}
 
 {
   "name": "Mine Updated",
@@ -60,6 +64,7 @@ Accept: application/json
 ###
 
 DELETE {{Restaurants_API_HostAddress}}/api/restaurants/4002
+Authorization: Bearer {{token}}
 
 
 ###
@@ -97,7 +102,7 @@ Accept: application/json
 
 ###
 
-POST {{Restaurants_API_HostAddress}}/register
+POST {{Restaurants_API_HostAddress}}/api/identity/register
 Content-Type: application/json
 Accept: application/json
 
@@ -109,7 +114,7 @@ Accept: application/json
 
 ###
 
-POST {{Restaurants_API_HostAddress}}/login
+POST {{Restaurants_API_HostAddress}}/api/identity/login
 Content-Type: application/json
 Accept: application/json
 
