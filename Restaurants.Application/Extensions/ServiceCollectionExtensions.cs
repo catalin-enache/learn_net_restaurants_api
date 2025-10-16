@@ -1,6 +1,7 @@
 using FluentValidation;
 using Microsoft.Extensions.DependencyInjection;
 using Restaurants.Application.Restaurants.Commands.CreateRestaurant;
+using Restaurants.Application.User;
 using SharpGrip.FluentValidation.AutoValidation.Mvc.Extensions;
 
 namespace Restaurants.Application.Extensions;
@@ -28,5 +29,8 @@ public static class ServiceCollectionExtensions
         // using SharpGrip.FluentValidation.AutoValidation.Mvc
         // https://github.com/SharpGrip/FluentValidation.AutoValidation
         services.AddFluentValidationAutoValidation();
+        
+        services.AddScoped<IUserContext, UserContext>();
+        services.AddHttpContextAccessor();
     }
 }
