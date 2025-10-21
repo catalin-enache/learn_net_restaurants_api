@@ -50,6 +50,10 @@ dotnet ef migrations add KiloCaloriesAddedToDish \
 dotnet ef migrations add IdentityAdded \
     --project Restaurants.Infrastructure \
     --startup-project Restaurants.API
+    
+dotnet ef migrations add UserAdditionalPropertiesAdded \
+    --project Restaurants.Infrastructure \
+    --startup-project Restaurants.API
 
 dotnet ef database update \
   --project Restaurants.Infrastructure \
