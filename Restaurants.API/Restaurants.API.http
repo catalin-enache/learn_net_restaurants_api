@@ -1,5 +1,5 @@
 @Restaurants_API_HostAddress = https://localhost:7110
-@token = CfDJ8G1S-21JmIpFmXzq71oVbcUJxn5xTY-4ScZiEAfspWfG88PtfxRSWl7Zg9M5I_TJJsbF9XiUWNe66q0KtSME7cYzC2g7feUmvLxnS98mqVx9dp8uratrzhpGx5Ktk-6T8-gcVWQrjseLxJZsyVoz6AzD-9hqEeAJF8oEv2xnLyTDNRtiFCFs6RG5Me_2jErdxTV5mtcbGRbbBbz0Morn6flLCkBaZYKsV1d4D2Nl76spHh81A1LRjXMQG0mM--mWfsNtcLstMuMAiPRO2hcRDPAly01vXy-aIZCxmrIFQjo_L5xzWobgu6fBSY2BCG1HD7qSHhOz3Ix_nBQDhGEIimfiKJ-jXY95d8R8xUi90bPRNBQfyCH1XsrFJrUips1wj5pOcbO8vJ4SfodCZL4PqjvE13Tu1F6G0pE4G4V4HeSiFWhr-m5GvK7LBBtFDG9UOdFVYEwKuYxrjvhjOr33X5K5eBeK813ZOL93jrSZTYBtWUh43-HIVAlgCQAoggHSKqOyf1flVslg1wW2-5o5Im9LKk9L57uAL4iP3SccMXx1HuWXoTNQWDNyOh1KWl2hRy8RcJJT5QIPrdBGZAgDw30pPouyHbZp0u2lmnDjDanS2RLGrsJIM2EQheqltwI-vaKBUcbudYwNmOZON11X-myyuZgKzhJbN7_hdvTLzneceN3rIwLU13spMLVcQaYLXQ
+@token = CfDJ8G1S-21JmIpFmXzq71oVbcUNNX25qHAtmA8tpVI8tQlbkSFKtW6Su1ohdVUgvfBzG7R6X0ScywSPDfDeOxCQrxg6Ilq3Vrwf7jFsIdxbsHQgCVVi5o3oQ_pWtEAZX-Hygm9GUm8db8tF50qrEK9UTo0szDbFiZordW-k4v38eVtMwbKnte1h3EZpoKziFUFZWRVjvFMrDt5DNzaBAsWfPR59wOMBzxFaNhJxJ2VSIfdxmhfGkG51Mb-QTyKUzCNNiZIw28KV7AqeJg_dL9AjJ74rS-_nRZ5K00OwXdn509gjlvvDYsgksntsW7Yr7JmxxiconNdFKd6mp5uDMLpvrRpKy9HaG-py1vlzsEKPAAAo9iDm1UHkV_f4j8lLQiF6YrkS4GaL34DyJPSlYPBZKX1XkyE1Eczp-uTFzyw1pysXSkmdTpwthq6OlGZ7DpHCPzA64dBt7jUOOIjGfhYRqv63RHN6BXbEPT01CLdjmNTm-e4w8StETLxEJ8of6qkh_KxYzX0J0izQ-LSi9irbD5Ipx0ai3kSOmps6Y5ta1C4k8MrEWz3u9xVEkbja2kj057jE6jUwDHinPF13gW75UHEEUTE8evnZ1-fdwP2o_OC-EOFKpJu4FYh4MEIsShc07oEOJXKbwdNA7u82IZigxXdfBFZ8_VFfIDfjEbF7Ek8bOhVXpnOrsl9RuktUCY4SVMUkIs7fWG9agpQh523zDhVabsBrvmOLaHwMhZug6C81Ub0UC8gMYyXACZlF-VhLANIImBDEqBYA-g5_TR9bS9rBYrl3SsiBy6Bojtjvcs1I
 
 GET {{Restaurants_API_HostAddress}}/weatherforecast/
 Accept: application/json
@@ -107,7 +107,7 @@ Content-Type: application/json
 Accept: application/json
 
 {
-    "email": "testuser@test.com",
+    "email": "user@test.com",
     "password": "Test123$"
 }
 
@@ -117,9 +117,10 @@ Accept: application/json
 POST {{Restaurants_API_HostAddress}}/api/identity/login
 Content-Type: application/json
 Accept: application/json
+# owner@test.com | admin@test.com | user@test.com
 
 {
-  "email": "testuser@test.com",
+  "email": "owner@test.com",
   "password": "Test123$"
 }
 

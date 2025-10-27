@@ -1,3 +1,5 @@
+using Microsoft.AspNetCore.Identity;
+using Restaurants.Domain.Constants;
 using Restaurants.Domain.Entities;
 using Restaurants.Infrastructure.Persistence;
 
@@ -16,7 +18,26 @@ internal class RestaurantSeeder(RestaurantsDbContext dbContext) : IRestaurantSee
                 await dbContext.Restaurants.AddRangeAsync(restaurants);
                 await dbContext.SaveChangesAsync();
             }
+
+            if (!dbContext.Roles.Any())
+            {
+                var roles = GetRoles();
+                await dbContext.Roles.AddRangeAsync(roles);
+                await dbContext.SaveChangesAsync();
+            }
         }
+    }
+    
+    private IEnumerable<IdentityRole> GetRoles()
+    {
+        var roles = new List<IdentityRole>
+        {
+            new(UserRoles.User),
+            new(UserRoles.Owner),
+            new(UserRoles.Admin)
+        };
+
+        return roles;
     }
 
     private static List<Restaurant> GetRestaurants()
