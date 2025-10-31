@@ -1,5 +1,5 @@
 @Restaurants_API_HostAddress = https://localhost:7110
-@token = CfDJ8G1S-21JmIpFmXzq71oVbcXtrKawFW1fhD63DnHgrQC-5NuYCoXw9SI_RleU1DdWwBV1fTTxkbjWbsZGdAuwJdCmo1dsU8x-IJO4B4qFrfzcBaUogqOBj3wXIKbRbCsOfM2wPsTQjkicpsagc5QVIsdkAY0W8YcS6xHsPBWDK1sdbGgR6UXTHDLr5ZUAaRhwkcaz9uplr-cI9UvHeY5Sn5wgiSDCMXSyPUnA-RADIYgEOLec5vbuO6P6Riph8WvpP52Ru1Ziiy77s2FTbWoL2-Gp9ReO96far4OR2SWULadiBsj1kUsIhqQBR7RUAexuvtZpawZUTsfCbNYXcHIhEz9bs82LME4kQ5e2ctKOqrnw7XHvBQIRcRTSHO1BA8XFaXV6EKN_B6Af5vLu5jj1aYUAQ6jtr7ePr4G1cy6k84RKCPxN9MjFa00GaQcRDc7-pW9Dvbk-z6iMSLuESO8EznBsHgT8fQf7Yo7WCJka3F0RNqLZGFfqrQnmu-p68tWQtABVQGIUkm6h2UhK1FPI3IqNGB70AFllU4zFVqMRfGNUOsxn5o1n0IjAGcURyS6uDAWYVo_-7juKHEQqat1nhL5jmv8v1WLvt456d2K-uOxQohUNUMhX_Mrvu3vZL6fCwca_0sce7YBYkWCTIYTT1SolnWMSgXlINob1SI14_Jtn2OQR8uc-FvrhFJZ0d7uHm0Sn6QL-7wtWzYWIycEIlFb7Q4H8p2Ddp7RsVZpJDCOZCf3xMV8EKXuBf-H5eCwArrRxpg_vYcf_DmrMzz2ckQuCEqFuyCgekjep--ka7C3V8W3ccGBVx4Lvb6ZoNHnDoovtFUCc2PzbUQhPGUA16iyuQtFPyWRaDOGmDPRf6uWW8EyDiC48cs03Dge9L9uBZg
+@token = CfDJ8G1S-21JmIpFmXzq71oVbcV4-EAMXsNgjHUMzjo5iNfOeqyTv70n7tg3u9wITZiYPQX5rvj9mkBGfGhmdKz1UbFzTqZ9y3M6TVJFyFh-GL2xwIy-nbcmSdZkBS1ijM--kfTzK6Dgcv91GiSPqOyzh7qjxlVBGjCGv0MSsN_aF64IDyoLXBEBJzvO__lPgYy3M-WYXjofmlMPueTS_NkPbr0-gMERiyHg2LBWLKYvlN-DpkPYi3i22rHD3bQpxDoU8hbBy0h8-IubAuaGCM9rCb38WQV3-sdyN-QFpbOZ6k8PftdgNYarBTI_3zISLV3IRLRA0jI3He6EcUxyOQdpoUi7mbXdEmUfWINa10WvGj81Y75d60KKx8nEVWrwEE4Yvqe0IOobVQLYtKRieefgfBf1faKmoOL-sYDzBxO-nxrc5EZnLEoN23A3jL0nqj_JcD_y33_nD2-a_kxDhW2j6Lthl0_LrRKOGUn0oGwod570FRr1Jmle9WALdCbMLWoSYjRZchp6U2yl0CVZ3jwjOTtGgbK_E1a8wlugGLtmgMhVd5jr6TajW0DaxI_9pGcnhzuxVzLZKOOAYtI6TXEGavv2hIx6Rmz1tnft7ZMayo5Z1oBnCWycIpxjRtfPGWmXtBWb_GAxzsxVVkKAlVVhbmv7jeK67BBnuKWidAc0Z4PbwHwgPCAArJ6oTUh8vxIZfX4u2wGEdfF34yC2hUeRSlI2jvQ5Bc_pripsrezaiRyc8RcEqaFfRjr2iiAB1m_l8aJE4_-6i_l_EgbGNmrp40BS3gB4c17w8axQqUHLzkMEsjUtvPN7hlNl7nNheCn4kpXIwAJJ05qZSSGv16UFfVJh6oyJ97U_NchheJuudNqN_fQPUZN3Me-TRhSLAgfytA
 
 GET {{Restaurants_API_HostAddress}}/weatherforecast/
 Accept: application/json
@@ -35,8 +35,8 @@ Accept: application/json
 Authorization: Bearer {{token}}
 
 {
-    "name": "Mine",
-    "description": "My Restaurant",
+    "name": "New",
+    "description": "Owner Restaurant",
     "category": "Japanese",
     "hasDelivery": true,
     "contactEmail": "r@kc",
@@ -120,7 +120,7 @@ Accept: application/json
 # owner@test.com | admin@test.com | user@test.com
 
 {
-  "email": "admin@test.com",
+  "email": "owner@test.com",
   "password": "Test123$"
 }
 
