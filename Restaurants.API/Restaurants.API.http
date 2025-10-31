@@ -107,7 +107,7 @@ Content-Type: application/json
 Accept: application/json
 
 {
-    "email": "user@test.com",
+    "email": "test@test.com",
     "password": "Test123$"
 }
 
