@@ -19,6 +19,14 @@ public class ErrorHandlingMiddleware(ILogger<ErrorHandlingMiddleware> logger) : 
             context.Response.ContentType = "application/json";
             await context.Response.WriteAsJsonAsync(ex.Message);
         }
+        catch (ForbidException ex)
+        {
+            logger.LogWarning(ex, "A forbid exception occurred");
+
+            context.Response.StatusCode = StatusCodes.Status403Forbidden;
+            context.Response.ContentType = "application/json";
+            await context.Response.WriteAsJsonAsync("Access forbidden");
+        }
         catch (Exception ex)
         {
             logger.LogError(ex, "An unhandled exception occurred: {Message}", ex.Message);
